@@ -1,0 +1,13 @@
+__pycach*
+
+outputs/
+tmp/
+bkp/
+repos/
+stats/
+
+*~
+*#*
+ip_config.py
+
+e2gittester/
